@@ -1,0 +1,8 @@
+name: plat004-sample
+on: pull_request
+permissions: {}
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "invented sample"
