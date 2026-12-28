@@ -1,1 +1,1 @@
-# plat004-personal
+# Invented sample project
